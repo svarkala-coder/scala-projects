@@ -9,7 +9,7 @@ object TypeClass {
    def makeSound(animal:A):String
  }
 
- given Animal[Dog] with {
+ given dogObject:Animal[Dog] with {
    def makeSound(dog:Dog):String =
      s"${dog.name} says woof"
  }
